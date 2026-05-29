@@ -1,0 +1,13 @@
+
+> podologia-sao-caetano@0.0.0 build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1857 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                [39m[1m[2m  0.67 kB[22m[1m[22m[2m │ gzip:  0.41 kB[22m
+[2mdist/[22m[35massets/main-DGpb6FLF.css  [39m[1m[2m 22.41 kB[22m[1m[22m[2m │ gzip:  4.79 kB[22m
+[2mdist/[22m[36massets/main-D2zVT4Kx.js   [39m[1m[2m277.41 kB[22m[1m[22m[2m │ gzip: 88.93 kB[22m
+[32m✓ built in 12.95s[39m
